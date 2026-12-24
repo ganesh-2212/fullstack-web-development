@@ -11,18 +11,18 @@ img {
 }
 
 :root {
+    --FONT1:sans-serif;
     --BGCOLOR: rgb(47, 46, 46);
     --ALT-BGCOLOR: rgb(56, 53, 53);
     --ONE-BGCOLOR: rgb(44, 42, 42);
     --ONE-COLOR: rgb(208, 204, 204);
-
-
 }
 
 .one {
     background-color: var(--ONE-BGCOLOR);
-    color: var(--ONE-COLOR) ;
+    color: var(--ONE-COLOR);
     padding: 10px;
+
 }
 
 .nowrap {
@@ -33,6 +33,7 @@ img {
 body {
     min-height: 100vh;
     background-color: black;
+    font-family: var(--FONT1);
 
     background-image: radial-gradient(white, var(--BGCOLOR));
 
@@ -52,13 +53,13 @@ html {
 }
 
 header {
-    padding: 10px;
     top: 0;
 }
 
 nav {
     background-color: rgb(247, 246, 244);
     color: rgb(245, 241, 241);
+    padding: 10px;
     font-weight: bold;
     display: flex;
     justify-content: space-evenly;
